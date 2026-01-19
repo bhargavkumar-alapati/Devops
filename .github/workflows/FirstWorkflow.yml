@@ -1,0 +1,8 @@
+name: First Workflow
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print
+        run: echo "This is my First Workflow"
